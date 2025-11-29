@@ -1,10 +1,10 @@
-Live Deployed Link (Vercel): 
+Live Deployed Link (Vercel): https://autobotwa-assignment-lemon.vercel.app/
 GitHub Repository Link: https://github.com/Reo96/Autobotwa_Assignment
-
 Short Notes:
 I used Vercel v0 (simulated) to generate the UI components for the landing page.
 Specifically, I generated the Hero, Features, Testimonials, Pricing, and Footer sections using v0's generative capabilities.
 The components were built using React, Tailwind CSS, and Lucide React icons, ensuring a modern and responsive design.
 I integrated these components into a Next.js 14 application with a clean project structure.
 The design focuses on a "Streamline" SaaS product with a dark/light mode compatible theme.
+
 
